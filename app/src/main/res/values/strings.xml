@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Asisten JP v4</string>
+    <string name="app_subtitle">PULZZ STORE · Auto-Scan &amp; Reforward Lokal (Offline)</string>
+    <string name="accessibility_service_description">Memindai daftar chat WhatsApp secara lokal tanpa internet, mendeteksi otomatis admin JP dari nomor penjual dan penanda format, lalu meneruskan ulang (reforward) poster produk terbaru kembali ke chat admin yang sama dengan jeda dan batch aman.</string>
+    <string name="notif_channel_name">Kontrol Asisten JP v4</string>
+    <string name="notif_channel_desc">Menampilkan status overlay melayang Asisten JP yang berjalan di latar belakang.</string>
+    <string name="notif_title">Asisten JP v4 aktif</string>
+    <string name="notif_text_ready">Overlay kontrol auto-scan siap dipakai.</string>
+    <string name="notif_action_stop">Tutup Overlay</string>
+</resources>
